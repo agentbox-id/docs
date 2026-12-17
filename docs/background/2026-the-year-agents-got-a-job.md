@@ -1,5 +1,5 @@
 ---
-description: A 2026 review of personal and team AI agents, from OpenClaw to Gemini, Grok Bot, Instinct, Muse, dots, Duet, Orca and Multica. What can you actually hand over?
+description: A 2026 review of personal and team AI agents, from OpenClaw, Pi and Hermes Agent to Gemini, Grok Bot, Instinct, Muse, dots, Duet, Orca and Multica. What can you actually hand over?
 ---
 
 # 2026: The Year Agents Got a Job
@@ -37,6 +37,28 @@ What caught my attention was how ordinary the second interaction could be. You s
 The [OpenClaw architecture][openclaw-architecture] gives that place a physical interpretation. A long-running Gateway coordinates messaging, clients and devices. You choose where to run it. A connected device can offer capabilities of its own. The phone in your pocket can be a perfectly good way to reach an agent running on a Mac mini somewhere else.
 
 This was the appeal of OpenClaw for me. You could make fairly independent choices about the model, the room the computer sat in and the channel through which it reached you. The price of that freedom arrived the first time the host went down while you were away. You were also the operations department.
+
+### January 31: the agent inside the agent
+
+Two days after the naming announcement, [Armin Ronacher pointed out][pi-jan] that a small coding agent by Mario Zechner was doing much of the work inside OpenClaw. It was called **Pi**. Ronacher also used it directly, as his everyday coding tool.
+
+That double life is easy to miss in a list of competing products. [Pi][pi] gives a programmer a terminal interface and gives a developer building another product a way to embed the same machinery. It handles the back and forth between a model and its tools. The developer can add tools, decide what goes into the model's context and build a different interface around it.
+
+My favorite example is Pi's `/tree` command. While fixing the event website, I can go back to the point where I assumed the date was hard-coded and try another approach: perhaps the page reads from the calendar. Both branches of the conversation survive. The website, of course, has only one published version. Going back in the conversation won't undo a deployment.
+
+## February: what Hermes Agent keeps from the last job
+
+[Nous Research released Hermes Agent in February][hermes-release]. Like OpenClaw, it let you choose a host and a model and reach the agent through a messaging app. Its most interesting question comes up the **second** time you give it the same job.
+
+Suppose the restaurant finally explains that changing a group booking requires a call to the events desk. The ordinary reservation form only handles small tables. After an afternoon of failed attempts, I would like to save three things:
+
+- **A fact:** Friday is confirmed for twelve.
+- **A procedure:** for a large party, call the events desk, get a confirmation number and only then release the old table.
+- **A limit:** this time, I asked to tell the guests myself.
+
+[Hermes][hermes] can search past sessions, maintain memory and turn a complicated task into a reusable skill that it can revise as it works. That gives the procedure a life beyond the conversation that produced it. I can inspect the instructions it saved without having to read the whole afternoon's transcript.
+
+The danger is saving the wrong lesson. A preference might travel to the next dinner. Permission to cancel a particular booking should expire with it. I would want to review an agent's new skills for exactly the same reason I would review a new employee's first draft of the office handbook.
 
 ## March to July: who keeps the computer on?
 
@@ -134,11 +156,23 @@ The closing stretch of the year is a useful correction to any market map drawn i
 
 Google's naming deserves a footnote. The company [renamed Spark to Task][gemini-tasks], keeping existing tasks and schedules. By December, [Agent][gemini-agent] offered a continuous conversation alongside individual tasks. The interesting part of the story is that both interfaces survived. Sometimes I just want a document. Sometimes I want somebody to keep an eye on a situation.
 
+### December 16: where the open tools showed up
+
+Go back to January's GitHub stars and you might expect OpenClaw to dominate this part of the story. In the December snapshots I checked, [OpenClaw][oc-repo] still had about 396,000 stars to [Hermes Agent's][hermes] 274,000.
+
+The [OpenRouter Top Apps][or-apps] snapshot I saw, with data through December 16, told a different story. In its **Today** view, Hermes Agent ranked first with 2.22 trillion tokens, Pi third with 1.95 trillion and OpenClaw ninth with 271 billion. Hermes alone accounted for about eight times OpenClaw's volume on that measure.
+
+Those are tokens routed through one service for apps that opt into tracking. A few busy installations can consume more than thousands of occasional users. Neither that day's traffic nor a cumulative star count tells us which agent had more people coming back every week.
+
+What surprised me was seeing Pi near the top in its own right. In January it was easy to tell the story of an assistant you could reach on WhatsApp and leave out the tool inside it. By December, two of the busiest names on this particular list belonged to tools you could adapt yourself.
+
 ## What you get to walk away from
 
 | Product | What you can hand over | Where I would still check |
 | --- | --- | --- |
 | OpenClaw | A recurring job on infrastructure you choose | Who keeps the host online and can recover it? |
+| Pi | A coding session you can branch or embed in another product | Which changes already took effect outside the session? |
+| Hermes Agent | A recurring job and a procedure it can refine | Did a one-time exception become a standing rule? |
 | Claude Cowork | A work session with files and tools | Does the next step need a connected desktop? |
 | Gemini Task / Agent | A scheduled task or several jobs in one conversation | Which browser, region and account can complete the action? |
 | Grok Bot | A role that can extend to a team | Which teammate can change the instructions? |
@@ -174,6 +208,12 @@ For the first time all week, I can forget about the restaurant.
 [kimi]: https://www.kimi.com/en/blog/kimi-k2-5
 [oc-intro]: https://openclaw.ai/blog/introducing-openclaw
 [openclaw-architecture]: https://docs.openclaw.ai/concepts/architecture
+[pi-jan]: https://lucumr.pocoo.org/2026/1/31/pi/
+[pi]: https://pi.dev/
+[hermes-release]: https://nousresearch.com/a-note-on-our-fundraise
+[hermes]: https://github.com/NousResearch/hermes-agent
+[oc-repo]: https://github.com/openclaw/openclaw
+[or-apps]: https://openrouter.ai/rankings?view=week
 [copilot-preview]: https://www.microsoft.com/en-us/copilot/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done/
 [copilot-ga]: https://www.microsoft.com/en-us/copilot/blog/2026/06/16/copilot-cowork-is-now-generally-available/
 [spark-intro]: https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/
