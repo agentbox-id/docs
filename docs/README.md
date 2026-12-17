@@ -6,6 +6,7 @@ The earlier `agentbox.id` mailbox service is no longer operating, and the Soul S
 
 ## Essays
 
+- **[2026: The Year Agents Got a Job](./background/2026-the-year-agents-got-a-job)** - from OpenClaw to personal agents and shared workspaces, what changed about handing off a job and getting it back?
 - **[A Computer for Your Agent: Five Ways to Build the Business](./background/a-computer-for-your-agent-five-ways-to-build-the-business)** - how managed setup, collaboration, rentals, device APIs, and colocation turn agent environments into different service businesses.
 - **[Agents Deserve Their Own Computers](./background/agents-deserve-their-own-computers)** - the case for a persistent computer where agents use existing software, people can step in, and work accumulates across sessions.
 - **[A Computer for the Agent, a Boundary Around Its Power](./background/a-computer-for-the-agent)** - what Meta's Muse suggests about persistent cloud computers, independent permission controls, and portable agent identity.
@@ -20,7 +21,7 @@ The earlier `agentbox.id` mailbox service is no longer operating, and the Soul S
 ## Research notes
 
 - **[Agent Delivery Architecture: Cloud Continuity and Local Reach](./research/agent-delivery-architecture-timeline)** - a sourced timeline separating durable agent state, cloud coordination, execution environments and local device access.
-- **[2026 Agent Market Review: Working Research Log](./research/2026-agent-market-review-research-log)** - a dated source collection, product timeline, and open questions in preparation for the year-end review.
+- **[2026 Agent Market Review: Working Research Log](./research/2026-agent-market-review-research-log)** - the source collection, product timeline and open questions behind the year-end essay.
 - **[Agent Runtime, Hosting, and Supplier Landscape](./research/agent-runtime-hosting-and-supplier-landscape)** - a point-in-time comparison of agent product forms, including the current Cloudflare Sandbox plus Hermes experiment and Meta Muse as a consumer-product reference.
 
 ## Experiment records

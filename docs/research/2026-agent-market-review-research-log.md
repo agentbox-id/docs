@@ -1,5 +1,7 @@
 # 2026 Agent Market Review: Working Research Log
 
+Read the published review: [2026: The Year Agents Got a Job](../background/2026-the-year-agents-got-a-job.md) (December 18). It adds Grok Bot, Orca, Multica and the December changes to Duet and Gemini. The working records below retain their original dates.
+
 > **Working research note v0.2 (updated December 6, 2026; first published November 9).** An evidence file for a year-end review. The initial six-product records below retain their November 9 review date. The December architecture supplement has its own source checks; this revision is not a full refresh of product access, prices or policies.
 
 ## December addition: delivery architecture

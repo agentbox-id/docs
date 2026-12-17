@@ -1,5 +1,7 @@
 # Agent Delivery Architecture: Cloud Continuity and Local Reach
 
+See [2026: The Year Agents Got a Job](../background/2026-the-year-agents-got-a-job.md) for the December 18 essay, including January coverage of Cowork and a comparison of personal and shared agents.
+
 > **Working research note v0.1 (December 6, 2026).** A supplement to the [2026 market research log](./2026-agent-market-review-research-log.md). This note incorporates a Muse-assisted research memo dated December 3 and checks its central claims against public official sources. It is an architecture survey, not a comparative product test.
 
 An increasingly useful way to deliver a personal agent is to keep its coordination and durable state available away from the user's laptop, while connecting that laptop when work requires its files, applications, or signed-in browser. Different devices can then reach the same ongoing work without each becoming the sole host of the agent.

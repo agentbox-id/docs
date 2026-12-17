@@ -6,6 +6,7 @@ The earlier `agentbox.id` mailbox service has ended, and the Soul Store has beco
 
 ## Essays
 
+- **[2026: The Year Agents Got a Job](2026-the-year-agents-got-a-job.md)** - a year in personal and team agents, told through one dinner reservation, a website change and a decision about who can speak for whom.
 - **[A Computer for Your Agent: Five Ways to Build the Business](a-computer-for-your-agent-five-ways-to-build-the-business.md)** - five commercial approaches to agent computing environments, and how they divide ownership, setup, control, and operational responsibility.
 - **[Agents Deserve Their Own Computers](agents-deserve-their-own-computers.md)** - why existing software, human intervention, and continuity make a persistent computer a candidate home for an agent's work.
 - **[A Computer for the Agent, a Boundary Around Its Power](a-computer-for-the-agent.md)** - Meta's Muse as a new test of persistent cloud computers, independent permission controls, and the identity that should survive a change of runtime.

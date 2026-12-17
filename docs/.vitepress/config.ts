@@ -55,6 +55,10 @@ export default defineConfig({
           items: [
             { text: 'Overview', link: '/background/' },
             {
+              text: '2026: The Year Agents Got a Job',
+              link: '/background/2026-the-year-agents-got-a-job',
+            },
+            {
               text: 'A Computer for Your Agent: Five Ways to Build the Business',
               link: '/background/a-computer-for-your-agent-five-ways-to-build-the-business',
             },
