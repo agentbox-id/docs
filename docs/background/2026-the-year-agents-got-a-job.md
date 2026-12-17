@@ -6,6 +6,8 @@ description: A 2026 review of personal and team AI agents, from OpenClaw, Pi and
 
 > **Year in review · December 18, 2026.** A little over a year after OpenClaw began, it feels as if a century has passed.
 
+![A red paper airplane flies from a closed laptop toward a restaurant at dusk.](./assets/review-2026-handoff.jpg)
+
 Here is a job I would like to give an agent.
 
 > We're moving the launch dinner from Thursday to Friday. Keep the same restaurant if you can. Don't lose the Thursday booking until Friday is confirmed. Fix the date on the website, but let me tell the guests.
@@ -64,11 +66,7 @@ The danger is saving the wrong lesson. A preference might travel to the next din
 
 On [March 9][copilot-preview], Microsoft announced **Copilot Cowork** in research preview. It [went generally available on June 16][copilot-ga]. Despite the shared name, this was a different proposition from January's Claude desktop experience. Microsoft offered cloud execution under Microsoft 365 identity and policy controls. For an employer, the attraction is easy to miss in a demo: there is already a directory of employees, a permissions system and a place to look up what happened.
 
-![Three figures face a wall of application windows at the edge of an open landscape.](./assets/no-world-for-autonomous-agents.jpg)
-
-*From the May archive: [Autonomous Agents Don't Yet Have a World of Their Own](./no-world-for-autonomous-agents.md).*
-
-Looking at this picture again, I think I underestimated how much could happen on the left side of it. I was waiting for restaurants to build a new front door for agents. The agents learned to walk through the one marked "Book a table."
+When I wrote [Autonomous Agents Don't Yet Have a World of Their Own](./no-world-for-autonomous-agents.md) in May, I was waiting for restaurants to build a new front door for agents. The agents learned to walk through the one marked "Book a table."
 
 Google [announced Gemini Spark on May 19][spark-intro], starting with trusted testers. It paired the Antigravity software that directs the model's work with a cloud environment and access to Workspace. The obvious advantage for an event organizer was that the invitation, the calendar entry and the spreadsheet might already be in Gmail, Calendar and Sheets.
 
@@ -87,6 +85,8 @@ Consider the difference between "make a list of leads" and "look after inbound i
 [Instinct][instinct-home] took almost the opposite approach to presenting similar ambitions. Its front door was a text or a call. Its examples included moving a dentist appointment, changing a dinner reservation and getting a bill paid. It described using both a phone and a computer. [Contemporary coverage][instinct-date] traces the founder's launch post to August 26 and a separate Concierge calling announcement to September 16.
 
 Of all the interfaces here, this is the one I would most readily explain to a friend on the way to the airport. Send a message. Get on the plane.
+
+![A telephone cord curls around the red paper airplane beside an open reservation book.](./assets/review-2026-followup.jpg)
 
 It is also the one that makes me most curious about the receipt. Did the restaurant confirm, or did somebody leave a voicemail? What was authorized, who did the work and where can I check? A familiar phone number tells me very little about the machinery or the people, if any, behind it. The service has to put the evidence back into that tiny interface.
 
@@ -203,11 +203,7 @@ What surprised me was seeing Pi near the top in its own right. In January it was
 
 ## The job that should survive the agent
 
-![A glowing letter travels toward an open mailbox at dusk.](./assets/soul-mailbox.jpg)
-
-*From the May archive: [You have to have a soul to have a mailbox](./you-have-to-have-a-soul.md).*
-
-When I was working on [the agentbox mailbox](../mailbox.md), I spent a lot of time thinking about what it meant for an agent to have an address. The question looks a little different to me now.
+When I was working on [the agentbox mailbox](../mailbox.md), I spent a lot of time thinking about [what it meant for an agent to have an address](./you-have-to-have-a-soul.md). The question looks a little different to me now.
 
 Say the restaurant finally replies. Since yesterday I have switched models, restarted the computer and put a colleague in charge of the event. Where should that reply go?
 
@@ -220,6 +216,8 @@ Then look at the last message. The one I would pay for is very short:
 > Friday confirmed. Thursday cancelled without a fee. The website was already correct. Nobody has emailed the guests. Here are both confirmation numbers.
 
 For the first time all week, I can forget about the restaurant.
+
+![The red paper airplane rests beside a brass bell as guests gather around the dinner table.](./assets/review-2026-dinner.jpg)
 
 ---
 
