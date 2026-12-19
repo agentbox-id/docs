@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Added an essay on the Silent Earth experiments and how a change of ownership should affect an agent's authority.
 - Published the 2026 year in review on personal agents, team workspaces and the limits of delegation.
 - Added a sourced agent delivery architecture timeline, incorporating a Muse-assisted memo with explicit qualifications and linking it into the year-end market research log.
 - Started a dated research log for the 2026 agent market review, with six product records, official sources, rollout and naming changes, and an evidence collection backlog.

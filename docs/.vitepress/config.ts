@@ -55,6 +55,10 @@ export default defineConfig({
           items: [
             { text: 'Overview', link: '/background/' },
             {
+              text: 'When the Boss Is Gone, Does the Agent Still Have a Job?',
+              link: '/background/when-the-boss-is-gone',
+            },
+            {
               text: '2026: The Year Agents Got a Job',
               link: '/background/2026-the-year-agents-got-a-job',
             },

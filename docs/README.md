@@ -6,6 +6,7 @@ The earlier `agentbox.id` mailbox service is no longer operating, and the Soul S
 
 ## Essays
 
+- **[When the Boss Is Gone, Does the Agent Still Have a Job?](./background/when-the-boss-is-gone)** - what Silent Earth tells us about agents that schedule their own return and the permissions they should keep.
 - **[2026: The Year Agents Got a Job](./background/2026-the-year-agents-got-a-job)** - from OpenClaw to personal agents and shared workspaces, what changed about handing off a job and getting it back?
 - **[A Computer for Your Agent: Five Ways to Build the Business](./background/a-computer-for-your-agent-five-ways-to-build-the-business)** - how managed setup, collaboration, rentals, device APIs, and colocation turn agent environments into different service businesses.
 - **[Agents Deserve Their Own Computers](./background/agents-deserve-their-own-computers)** - the case for a persistent computer where agents use existing software, people can step in, and work accumulates across sessions.
