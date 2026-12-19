@@ -1,3 +1,8 @@
+---
+description: "How personal agents combine cloud execution and local device access. A timeline comparing OpenClaw, Claude Cowork, Muse, dots and Manus."
+published: "2026-12-06"
+---
+
 # Agent Delivery Architecture: Cloud Continuity and Local Reach
 
 See [2026: The Year Agents Got a Job](../background/2026-the-year-agents-got-a-job.md) for the December 18 essay, including January coverage of Cowork and a comparison of personal and shared agents.

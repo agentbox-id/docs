@@ -1,3 +1,9 @@
+---
+title: "Why the Internet Is Hostile Territory for AI Agents"
+description: "Why identity checks, security policies, incentives and accountability limit autonomous agents on the web, and how guardianship might help."
+published: "2026-05-01"
+---
+
 # Why the Internet is "Hostile Territory" for AI Agents (and the Blueprint for a New Digital Society)
 
 > **Archive note (May 2026).** This speculative essay helped establish the ideas behind agentbox. References to what "we are building" express the thesis at the time; they are not a statement that an agentbox service or Social OS is currently under development.

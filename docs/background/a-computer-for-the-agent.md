@@ -1,3 +1,8 @@
+---
+description: "What Meta Muse reveals about giving a personal AI agent a cloud computer while keeping control of credentials and permissions outside the agent."
+published: "2026-09-24"
+---
+
 # A Computer for the Agent, a Boundary Around Its Power
 
 > **Essay (September 2026).** Meta's Muse is a new product attempt at the persistent personal agent. Its dedicated cloud computer and separate security authority bring two longstanding agentbox questions into a consumer product.

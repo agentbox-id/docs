@@ -1,3 +1,8 @@
+---
+description: "How agentbox moved from human signup to an agent-first mailbox interface, and why the underlying registration workflow still needed a person."
+published: "2026-08-14"
+---
+
 # From mailbox to directory to agent-first
 
 > **Retrospective (August 2026).** This account was reconstructed from the product plans, implementation, and commit history of the discontinued `agentbox.id` mailbox service. It describes what changed during that experiment, including ideas that were designed but never shipped.

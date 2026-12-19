@@ -1,3 +1,8 @@
+---
+description: "A dated source log tracking OpenClaw, Claude Duet, OpenAI dots, Gemini Spark, Meta Muse and Instinct for the 2026 agent market review."
+published: "2026-11-09"
+---
+
 # 2026 Agent Market Review: Working Research Log
 
 Read the published review: [2026: The Year Agents Got a Job](../background/2026-the-year-agents-got-a-job.md) (December 18). It adds Grok Bot, Orca, Multica and the December changes to Duet and Gemini. The working records below retain their original dates.

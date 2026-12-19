@@ -1,3 +1,9 @@
+---
+title: "Where AI Agents Run: Local, Temporary and Persistent Environments"
+description: "Compare local AI agents, temporary sandboxes and persistent cloud computers, and see where a stable address fits into each design."
+published: "2026-05-09"
+---
+
 # What's in the box?
 
 > **Archive note (May 2026).** Written while the `agentbox.id` mailbox was active. Its market snapshots and timeline were contemporary estimates, and its present-tense product claims are now historical.

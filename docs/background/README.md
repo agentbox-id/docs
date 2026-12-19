@@ -1,3 +1,8 @@
+---
+title: "Essays on AI Agents and Delegation"
+description: "Read the agentbox essays on personal AI agents, the computers they use, and what happens to delegated work when people or machines change."
+---
+
 # Background
 
 Long-form essays from the ongoing agentbox exploration. They are dated arguments, not continuously updated accounts of the agent ecosystem.

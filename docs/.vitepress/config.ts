@@ -1,7 +1,8 @@
 import { defineConfig } from 'vitepress'
 import { copyFile, mkdir } from 'node:fs/promises'
-import { resolve } from 'node:path'
+import { basename, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { hostname, indexable, pageMetadata, socialImages } from './seo'
 
 const docsRoot = fileURLToPath(new URL('..', import.meta.url))
 
@@ -12,6 +13,12 @@ export default defineConfig({
   base: '/',
   cleanUrls: true,
   lastUpdated: true,
+  srcExclude: ['**/*.draft.md', '**/*-brief.md'],
+  sitemap: {
+    hostname,
+    transformItems: items => items.filter(item => indexable(item.url)),
+  },
+  transformPageData: pageMetadata,
   head: [
     [
       'script',
@@ -22,7 +29,11 @@ export default defineConfig({
 
   async buildEnd(siteConfig) {
     await mkdir(resolve(siteConfig.outDir, 'setup'), { recursive: true })
+    await mkdir(resolve(siteConfig.outDir, 'social'), { recursive: true })
     await Promise.all([
+      ...Object.values(socialImages).map(({ file }) =>
+        copyFile(resolve(docsRoot, file), resolve(siteConfig.outDir, 'social', basename(file)))
+      ),
       copyFile(resolve(docsRoot, 'static/skill.txt'), resolve(siteConfig.outDir, 'skill.md')),
       copyFile(
         resolve(docsRoot, 'static/soul-loader.txt'),

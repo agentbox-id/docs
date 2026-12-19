@@ -1,3 +1,8 @@
+---
+description: "Compare managed agent runtimes, persistent VMs and sandboxes, including Hermes Agent on Google Cloud and an agentbox Cloudflare prototype."
+published: "2026-09-04"
+---
+
 # Agent Runtime, Hosting, and Supplier Landscape
 
 > **Working research note v0.3 (updated September 24, 2026; first published September 4, 2026).** This is a point-in-time technical survey for the continuing agentbox exploration, informed by the earlier aClaw experiment. It maps options for a future runtime proof of concept; it is not a product announcement, procurement recommendation, or committed roadmap.

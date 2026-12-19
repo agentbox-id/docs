@@ -1,3 +1,8 @@
+---
+description: "Why a personal AI agent might need a dedicated computer, from browser sign-ins and desktop software to human handoffs and recovery."
+published: "2026-10-26"
+---
+
 # Agents Deserve Their Own Computers
 
 > **Essay (October 26, 2026).** The case for giving an agent a persistent computer: existing software, a shared place for human intervention, and work that survives a change of model or session.

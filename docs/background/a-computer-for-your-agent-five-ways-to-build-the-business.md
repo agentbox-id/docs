@@ -1,3 +1,8 @@
+---
+description: "Compare five ways to sell AI agent computing environments, from managed setup to Mac mini rental and colocation. Who owns and maintains the machine?"
+published: "2026-11-09"
+---
+
 # A Computer for Your Agent: Five Ways to Build the Business
 
 > **Essay (November 9, 2026).** Five commercial approaches to giving agents somewhere to work, from managed setup and collaboration to device control and customer-owned hardware.

@@ -1,3 +1,8 @@
+---
+description: "Why the internet has accounts for humans and APIs for services, but few ways for autonomous agents to establish identities of their own."
+published: "2026-05-01"
+---
+
 # Autonomous Agents Don't Yet Have a World of Their Own
 
 > **Archive note (May 2026).** Written during the `agentbox.id` experiment. The service and proposed directory described below are no longer operating; the essay is retained for its infrastructure argument.

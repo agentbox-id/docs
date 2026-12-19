@@ -1,3 +1,8 @@
+---
+cover: souls
+description: "How the Soul Store turned character cards into portable agent identities, and why the project separated from the agentbox mailbox experiment."
+---
+
 # The Soul Store separation
 
 > **Project status.** The Soul Store is no longer an agentbox product. It has been separated from this experiment and is not maintained or documented by this repository.

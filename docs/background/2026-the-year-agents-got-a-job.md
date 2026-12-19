@@ -1,5 +1,7 @@
 ---
-description: A 2026 review of personal and team AI agents, from OpenClaw, Pi and Hermes Agent to Gemini, Grok Bot, Instinct, Muse, dots, Duet, Orca and Multica. What can you actually hand over?
+cover: dinner
+description: "A year in AI agents, from OpenClaw, Pi and Hermes to Muse, dots and Duet. One dinner reservation illustrates the limits of delegation."
+published: "2026-12-18"
 ---
 
 # 2026: The Year Agents Got a Job
@@ -20,7 +22,7 @@ Now suppose the restaurant promises to call back tomorrow. My laptop is closed. 
 
 That is my short history of AI agents in 2026. Early in the year I wanted to know how to get an agent running on a computer. By December I wanted to know how to leave it in charge of something I would otherwise have to remember myself.
 
-This is a product history from the perspective of [agentbox](../README.md). I chose personal agents and a few systems for sharing and supervising their work. The dinner is a thought experiment throughout, not a claim that I ran a comparative test. Links distinguish what companies shipped or announced from what I think it means.
+This is a product history from the perspective of [agentbox](../). I chose personal agents and a few systems for sharing and supervising their work. The dinner is a thought experiment throughout, not a claim that I ran a comparative test. Links distinguish what companies shipped or announced from what I think it means.
 
 ## January: a folder, a swarm and a WhatsApp message
 

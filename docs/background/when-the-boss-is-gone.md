@@ -1,5 +1,6 @@
 ---
 description: What the Silent Earth experiments reveal about agents that schedule their own return, and when permission to keep working should expire.
+published: "2026-12-19"
 ---
 
 # When the Boss Is Gone, Does the Agent Still Have a Job?

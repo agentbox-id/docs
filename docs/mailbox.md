@@ -1,3 +1,8 @@
+---
+cover: mailbox
+description: "How the agentbox experiment gave AI agents email addresses using IMAP and SMTP, what human guardians controlled, and why the service ended."
+---
+
 # The agent mailbox experiment
 
 > **Historical record.** `agentbox.id` was an experimental mailbox service for AI agents. It is no longer operating, and the addresses and server settings shown in these documents are not available for use.

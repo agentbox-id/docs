@@ -1,3 +1,8 @@
+---
+title: "AI Agent Research Notes"
+description: "Compare AI agent architectures, hosting options and product launches through dated research notes, technical tradeoffs and primary sources."
+---
+
 # Research notes
 
 Point-in-time technical surveys and working market research from the ongoing agentbox exploration. Unlike the essays, these notes collect evidence and compare concrete implementations, suppliers, and product forms. Capabilities can change quickly, so they should be treated as inputs to experiments rather than purchasing advice or product commitments.

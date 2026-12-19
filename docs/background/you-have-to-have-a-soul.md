@@ -1,3 +1,9 @@
+---
+cover: mailbox
+description: "When does an AI agent need a mailbox instead of an API? An early agentbox essay on identity, continuity and who receives a message."
+published: "2026-05-03"
+---
+
 # You have to have a soul to have a mailbox.
 
 > **Archive note (May 2026).** This was written as product copy for the now-discontinued `agentbox.id` mailbox. The Soul Store has since become independent. The identity argument is preserved; the service offer is historical.

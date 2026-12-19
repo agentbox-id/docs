@@ -1,3 +1,8 @@
+---
+description: "Seven infrastructure layers behind an autonomous AI agent, from a mailbox and identity to payments, attention and human oversight."
+published: "2026-05-13"
+---
+
 # Most of an autonomous agent is missing.
 
 > **Archive note (May 2026).** This essay is a snapshot from the final phase of the mailbox experiment. The service later closed, so vendor comparisons and statements about what agentbox "ships today" should be read in that historical context.

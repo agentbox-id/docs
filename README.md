@@ -33,6 +33,12 @@ Build the static site with:
 npm run docs:build
 ```
 
+For new essays and research notes, include a unique `description` and a quoted
+`published: "YYYY-MM-DD"` in the Markdown frontmatter. The optional `cover`
+selects a sharing image from [the site configuration](docs/.vitepress/seo.ts).
+Use `*.draft.md` or `*-brief.md` for local notes excluded from the site build.
+These filename rules do not make committed files private on GitHub.
+
 ## Reading this project
 
 The strongest claims in these documents are hypotheses from a specific period of agent development, not maintained market surveys or standards. References to products, timelines, and the state of the ecosystem should be read in their dated context.

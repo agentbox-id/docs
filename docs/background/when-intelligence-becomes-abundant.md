@@ -1,3 +1,8 @@
+---
+description: "As models improve, what stays scarce? A look at execution, permissions, distribution and the value of durable identity for AI agents."
+published: "2026-09-04"
+---
+
 # When Intelligence Becomes Abundant, What Remains Scarce?
 
 > **Essay (September 2026).** Written after the `agentbox.id` mailbox service stopped, this note continues agentbox's runtime inquiry in light of stronger models and the changing role of AI builders.

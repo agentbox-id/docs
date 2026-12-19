@@ -1,3 +1,8 @@
+---
+title: "AI Agent Infrastructure: Essays and Research"
+description: "Essays and research on AI agent infrastructure, from personal computers and persistent identity to team workflows, permission boundaries and recovery."
+---
+
 # agentbox
 
 agentbox is an ongoing exploration of the identity, addressability, runtime, and governance infrastructure that AI agents may need. For now, its public form is this collection of essays and design documents.
