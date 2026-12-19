@@ -124,7 +124,7 @@ A Work task gave me a place to continue a particular piece of work. A [dot][dots
 
 That last detail sounds minor until you have delegated ten things. If every worker sends five updates, you have just hired yourself as a full-time dispatcher.
 
-An old agentbox draft called [Agent Attention Runtime](https://github.com/imphillip/agentbox/blob/main/protocols/agent-attention-runtime.md) asked how much of an agent's time and money an incoming message deserved. We never built it. Reading it again, I would add a second budget: how often the agent gets to interrupt me.
+An old agentbox draft called [Agent Attention Runtime](https://github.com/agentbox-id/docs/blob/main/protocols/agent-attention-runtime.md) asked how much of an agent's time and money an incoming message deserved. We never built it. Reading it again, I would add a second budget: how often the agent gets to interrupt me.
 
 Three emails from the same restaurant can spend those budgets very differently. Ignore the newsletter. Check the proposed menu against twelve guests' dietary requirements quietly. If the restaurant will hold Friday for only ten minutes and wants a nonrefundable deposit, call me now.
 

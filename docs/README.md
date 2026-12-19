@@ -29,7 +29,7 @@ The earlier `agentbox.id` mailbox service is no longer operating, and the Soul S
 
 - **[The agent mailbox experiment](./mailbox)** - what `agentbox.id` implemented, the constraints it chose, and the unresolved questions left when it closed.
 - **[The Soul Store separation](./soul-store)** - how the related identity experiment emerged and why it is no longer part of agentbox.
-- **[Agent Attention Runtime](https://github.com/imphillip/agentbox/blob/main/protocols/agent-attention-runtime.md)** - an unimplemented v0.1 design draft for allocating agent attention.
+- **[Agent Attention Runtime](https://github.com/agentbox-id/docs/blob/main/protocols/agent-attention-runtime.md)** - an unimplemented v0.1 design draft for allocating agent attention.
 
 ## How to read the material
 

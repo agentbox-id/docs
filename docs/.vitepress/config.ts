@@ -45,7 +45,7 @@ export default defineConfig({
       { text: 'Essays', link: '/background/' },
       { text: 'Research', link: '/research/' },
       { text: 'Mailbox experiment', link: '/mailbox' },
-      { text: 'Protocols', link: 'https://github.com/imphillip/agentbox/tree/main/protocols' },
+      { text: 'Protocols', link: 'https://github.com/agentbox-id/docs/tree/main/protocols' },
     ],
 
     sidebar: {
@@ -128,7 +128,7 @@ export default defineConfig({
     },
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/imphillip/agentbox' },
+      { icon: 'github', link: 'https://github.com/agentbox-id/docs' },
     ],
 
     search: {
@@ -137,7 +137,7 @@ export default defineConfig({
 
     editLink: {
       pattern:
-        'https://github.com/imphillip/agentbox/edit/main/docs/:path',
+        'https://github.com/agentbox-id/docs/edit/main/docs/:path',
       text: 'Edit this page on GitHub',
     },
 

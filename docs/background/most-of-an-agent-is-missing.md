@@ -20,7 +20,7 @@ A sketch we drew at the start of the agentbox project, then put aside as wrong, 
 | **Wallet** (programmatic payments, custody, micro-spend) | Money the agent can spend autonomously within budget | Mostly aspirational. Some crypto stacks closest; Anthropic's payment work just beginning. |
 | **Memory** (vector + episodic + procedural, cross-session) | What makes *last week's exchange affects today's decision* actually true | Partial. Vector DBs exist and are commodified; the episodic and procedural layers above them are markdown-and-prayer. |
 | **Coordination** (agent-to-agent RPC, swarm, multi-actor) | Two agents talking without an HTTP server pretending to be a person | Almost empty. MCP is the closest thing for tools; agent-to-agent protocols are early proposals. |
-| **Attention** (internal drive, opportunity-cost decisions, attention budget) | The loop that decides what to do when nobody asked | Almost empty. We've drafted [Agent Attention Runtime](https://github.com/imphillip/agentbox/blob/main/protocols/agent-attention-runtime.md) as a spec; nobody implements it yet. |
+| **Attention** (internal drive, opportunity-cost decisions, attention budget) | The loop that decides what to do when nobody asked | Almost empty. We've drafted [Agent Attention Runtime](https://github.com/agentbox-id/docs/blob/main/protocols/agent-attention-runtime.md) as a spec; nobody implements it yet. |
 
 Seven slots. Two are commodified. The rest are mostly empty or stuck at proposals.
 

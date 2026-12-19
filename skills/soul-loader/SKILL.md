@@ -165,7 +165,7 @@ soul-loader v0.3 supports any runtime that follows the [Claude skills](https://g
 | `openclaw` | `SOUL.md` + `AGENTS.md` (managed section) + `IDENTITY.md` in an OpenClaw workspace | Production |
 | `generic` | Skeleton fallback for unspecified runtimes | Skeleton; fills in a later release |
 
-If your runtime is something else (an in-house framework, GenericAgent, etc.) — as long as it scans a skills directory for `skills/<name>/SKILL.md` and runs Python ≥ 3.10, dropping the `soultavern/` folder there should work. SoulTavern picks the `generic` target in unrecognized environments. Open an issue at [github.com/imphillip/agentbox](https://github.com/imphillip/agentbox) if you want explicit per-runtime support wired up.
+If your runtime is something else (an in-house framework, GenericAgent, etc.) — as long as it scans a skills directory for `skills/<name>/SKILL.md` and runs Python ≥ 3.10, dropping the `soultavern/` folder there should work. SoulTavern picks the `generic` target in unrecognized environments. Open an issue at [github.com/agentbox-id/docs](https://github.com/agentbox-id/docs) if you want explicit per-runtime support wired up.
 
 ## Card sources
 
