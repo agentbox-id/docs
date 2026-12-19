@@ -12,6 +12,7 @@ Some documents retain the language and assumptions of the period in which they w
 
 ## Contents
 
+- [Agent identity and lifecycle: design principles](./design/identity-and-lifecycle.md) - a working note in Chinese on what makes an agent the same agent, who may wake it, and how to test continuity across machines.
 - [`docs/background/`](./docs/background) - essays and retrospectives about agent identity, addressability, infrastructure, autonomy, and responsibility.
 - [`docs/research/`](./docs/research) - dated technical surveys and candidate architectures for future agentbox experiments.
 - [`docs/mailbox.md`](./docs/mailbox.md) - a retrospective record of the mailbox experiment and its design boundaries.
