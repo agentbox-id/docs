@@ -1,6 +1,6 @@
 # Agent 的身份与生命周期：原则、边界与第一轮实验
 
-2026-12-19 · 讨论稿 v0.1 · 供后续产品与协议设计使用
+2026-12-19 · 讨论稿 v0.2 · 供后续产品与协议设计使用
 
 > Agent 不必一直运行，才能一直存在。
 
@@ -98,13 +98,51 @@ Agentbox 可以提供解析、中继、定时投递和开源监听器。运行�
 | 改变一个条件 | 建议验收标准 |
 | --- | --- |
 | 九点时 B 离线 | 不报成功；保留期内重连后补投并标明迟到，超期则可查到过期状态 |
+| B 在线，但调度服务从八点五十九分停到九点零一分 | 服务恢复后能查到原编号；保留期内补投，已过期则报告过期，无需重新预约 |
 | 收件后进程启动失败 | 能区分“已收件”和“未启动”，可以追查失败 |
 | 同一提醒被重复投递 | 模拟收件箱只产生一条处理记录 |
 | A 用旧配置重新上线 | 已交接的提醒不再发给旧监听器；无法判断归属时显式报告冲突 |
 | 休眠期间邮箱授权被撤销 | 可收到提醒，但不读取模拟回信 |
 | 联系人试图直接叫醒 Agent | 未获唤醒许可时，不启动模型，也不产生推理费用 |
 
-## 五、下一轮要决定什么
+## 五、相邻系统：换了机器，九点的提醒跟谁走？
+
+同样是“明早九点查回信”，系统可以把这件事交给一台机器、一个工作区里的角色，或一个能在不同机器上激活的逻辑个体。平时看不出差别。把 A 关掉，让 B 接手，差别就出现了。
+
+以下是截至 2026-12-19 的文档对照，未对各项目做跨机实测。引用的是各自的机制，实验建议是我们自己的推论。
+
+### Multica 和 Paperclip：谁安排下一次工作？
+
+[Multica](https://github.com/multica-ai/multica) 把工作区里的 [Agent](https://multica.ai/docs/agents)、执行环境（Runtime）和一次运行（Run）分开。Agent 不必常驻，工作可以由[定时或外部事件](https://multica.ai/docs/autopilots)触发。原机器离线时，身份和历史仍在，但排队的任务等待绑定的 Runtime，不会因为另一台机器在线就转过去。[解绑时](https://multica.ai/docs/daemon-runtimes)，排队和进行中的任务会被取消，相关自动化会暂停。
+
+[Paperclip 的 Heartbeat](https://docs.paperclip.ing/guides/welcome/key-concepts/) 给了“唤醒”一个具体含义：一次有限的工作机会，Agent 在此期间检查收件箱并处理事务。它和 Magpie 用于维持网络会话的心跳不是同一件事。监听器可以一直在线，而 Agent 一次也没有运行。
+
+对 Agentbox，值得检验的是：**迁移时能否撤销 A 的接收权，却保留昨晚的提醒？** 如果必须在 B 上重新安排任务，保住的只是身份和历史。
+
+### Orleans 和 Dapr：谁记得要叫醒它？
+
+[Orleans 的虚拟 Actor](https://learn.microsoft.com/en-us/dotnet/orleans/overview)把逻辑个体（Grain）和运行实例（Activation）分开。[Reminder](https://learn.microsoft.com/en-us/dotnet/orleans/grains/timers-and-reminders) 绑定到 Grain。到点时即使没有活跃实例，运行系统也能创建实例接收提醒。[Dapr Actors](https://docs.dapr.io/developing-applications/building-blocks/actors/actors-timers-reminders/) 也区分随实例停止的计时器和可持久化的提醒。
+
+但 Orleans 保存周期提醒的定义，不逐次保存每次触发。整个集群在九点停机，可能错过这一次。对周期巡检，等下一轮或许可行；对只约了一次的回信检查，根本没有下一轮。因此实验要分别测试**只有 Agent 停止**和**调度服务也在九点停机**。后者恢复后，仍应能查到这次约定是待补投、已送达，还是已过期。
+
+### 通信网络：如何把提醒送到 B？
+
+| 参照 | 已有机制 | 对 Agentbox 的问题 |
+| --- | --- | --- |
+| [Nostr](https://github.com/nostr-protocol/nips/blob/master/01.md) 与 [XMTP](https://xmtp.org/) | 前者以密钥标识事件作者，支持中继实时订阅；后者提供端到端加密消息网络 | 订阅者或收件端收到消息，凭什么获得启动 Agent 的权限？ |
+| [DIDComm 路由](https://book.didcomm.org/routing/)与 [Message Pickup](https://didcomm.org/messagepickup/4.0/) | 中介可代收消息，接收方可以提取，也可以请求实时投递 | 监听器能否代收密文并确认收件，而无需读取正文或代表 Agent 签名？ |
+| Fetch.ai [uAgents](https://uagents.fetch.ai/docs/getting-started/address)、[Almanac](https://network.fetch.ai/docs/introduction/almanac/register-in-almanac) 和 [Mailbox](https://uagents.fetch.ai/docs/agentverse/mailbox) | Agent 地址、端点登记与离线代收可以组合使用 | 昨天创建的提醒，能否在今天投递时才查询当前接收端？ |
+| [DIM / MKM](https://github.com/dimchat/mkm-py) 与 [Magpie](https://github.com/moky/magpie) | MKM 的 ID 可带终端标识；Magpie 的桥接 ID 用于中继寻址 | 计划迁移后，谁有权把原身份的路由从 A 更新到 B？旧路由何时失效？ |
+
+### Urbit：旧机器又上线了怎么办？
+
+[Urbit 的 Ames](https://docs.urbit.org/build-on-urbit/core-academy/ca08) 把网络地址与身份结合起来。它的[迁移说明](https://docs.urbit.org/user-manual/os/basics)要求先停止原实例再移动数据，明确不支持两份副本同时运行。这个操作前提值得写进实验：先验证 A 配合交接的情形，再单独验证 A 失联或恢复旧备份的情形。一次正常迁移不能证明系统能识别两个持有同一私钥的个体。
+
+### 对第一轮设计的建议
+
+“拥有自主身份的虚拟 Actor”可以作为工作假设。借用虚拟 Actor 的激活机制，但身份不由某个集群或工作区签发。先把三件事分开记录：**提醒约给谁、当前交给哪台机器、哪一次运行处理了它**。换机只更新第二项，重试不改变原提醒编号。最后分别核对收件、启动和处理结果，再判断昨晚的约定有没有兑现。
+
+## 六、下一轮要决定什么
 
 建议先回答第一题，再定接口。每个问题都需要留下选择、理由和被放弃的替代方案。
 
