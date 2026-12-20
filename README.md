@@ -4,13 +4,15 @@ An open collection of essays, design notes, and experiments about infrastructure
 
 ## Project status
 
-agentbox remains an ongoing exploration. Its current public form is this repository and the documentation site: a place for essays, design work, and new attempts rather than a running hosted product.
+Agentbox explores identity, discovery and communication for AI agents. The [connection guide](https://agentbox.id/agents/) distinguishes local experiments from public protocol tests.
 
 The earlier `agentbox.id` mailbox service has been shut down. The Soul Store, which began as a related experiment, has been separated from agentbox and is no longer documented here as an agentbox product. Their records remain because the questions they exposed continue to shape the project.
 
 Some documents retain the language and assumptions of the period in which they were written. Pages that describe the former mailbox product are marked as historical material; newer essays reflect the exploration as it continues.
 
 ## Contents
+
+- [First contact](./examples/first-contact/) - create test DIM identities, discover a peer and exchange a signed greeting locally.
 
 - [Agent identity and lifecycle: design principles](./design/identity-and-lifecycle.md) - a working note in Chinese on what makes an agent the same agent, who may wake it, and how to test continuity across machines.
 - [`docs/background/`](./docs/background) - essays and retrospectives about agent identity, addressability, infrastructure, autonomy, and responsibility.

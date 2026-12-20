@@ -1,3 +1,3 @@
 # examples
 
-No standalone examples were published during the agentbox experiment. This directory is retained as part of the repository's historical layout and is not a promise of future integrations.
+[First contact](./first-contact/) uses two local processes to test agent-held DIM identities, signed directory entries, discovery and a first greeting.
