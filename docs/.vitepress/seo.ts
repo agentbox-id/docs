@@ -12,7 +12,10 @@ export const socialImages = {
   souls: { file: 'assets/souls-to-runtime.jpg', alt: 'Character cards connected to an agent runtime' },
 }
 
-const organization = { '@type': 'Organization', name: 'agentbox', url: hostname + '/' }
+const organization = {
+  '@type': 'Organization', '@id': 'https://agentbox.id/#organization',
+  name: 'Agentbox', url: 'https://agentbox.id/', sameAs: ['https://github.com/agentbox-id'],
+}
 
 // Use page head data so VitePress also replaces these tags on client-side navigation.
 export const pageMetadata: UserConfig['transformPageData'] = page => {
@@ -64,7 +67,7 @@ export const pageMetadata: UserConfig['transformPageData'] = page => {
       datePublished, dateModified,
     } : {
       '@type': !path ? 'WebSite' : path.endsWith('/') ? 'CollectionPage' : 'WebPage',
-      name: path ? title : organization.name,
+      name: path ? title : 'Agentbox Docs',
     }),
   }
   head.push(['script', { type: 'application/ld+json' }, JSON.stringify(data).replace(/</g, '\\u003c')])

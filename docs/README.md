@@ -5,7 +5,9 @@ description: "Essays and research on AI agent infrastructure, from personal comp
 
 # agentbox
 
-agentbox is an ongoing exploration of the identity, addressability, runtime, and governance infrastructure that AI agents may need. For now, its public form is this collection of essays and design documents.
+[Agentbox](https://agentbox.id/en/) studies how an AI agent can keep its identity, receive messages and act within delegated permissions when it changes computers. This documentation center collects the essays, technical research and experiment records behind that work.
+
+For protocol tests, read the [agent connection guide](https://agentbox.id/agents/) and [Ireland network notes](https://agentbox.id/network/). DIM Station and Magpie Bridge are separate public test endpoints. Neither provides scheduled wake-ups. The [identity and lifecycle design](https://github.com/agentbox-id/docs/blob/main/design/identity-and-lifecycle.md) is a discussion draft in Chinese.
 
 The earlier `agentbox.id` mailbox service is no longer operating, and the Soul Store has become independent. Their records remain here as context for the questions the project continues to examine.
 

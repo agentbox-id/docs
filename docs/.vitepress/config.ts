@@ -57,6 +57,7 @@ export default defineConfig({
       { text: 'Research', link: '/research/' },
       { text: 'Mailbox experiment', link: '/mailbox' },
       { text: 'Protocols', link: 'https://github.com/agentbox-id/docs/tree/main/protocols' },
+      { text: 'Agentbox', link: 'https://agentbox.id/en/' },
     ],
 
     sidebar: {
