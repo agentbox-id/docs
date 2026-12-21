@@ -9,7 +9,7 @@ const docsRoot = fileURLToPath(new URL('..', import.meta.url))
 export default defineConfig({
   title: 'agentbox',
   description:
-    'Essays, design notes, and ongoing explorations of infrastructure for AI agents.',
+    'Agentbox documentation on DIM, agent identity, messaging and lifecycle research.',
   base: '/',
   cleanUrls: true,
   lastUpdated: true,
@@ -52,10 +52,10 @@ export default defineConfig({
 
   themeConfig: {
     nav: [
-      { text: 'Home', link: '/' },
+      { text: 'Docs', link: '/' },
+      { text: 'DIM guide', link: '/dim' },
       { text: 'Essays', link: '/background/' },
       { text: 'Research', link: '/research/' },
-      { text: 'Mailbox experiment', link: '/mailbox' },
       { text: 'Protocols', link: 'https://github.com/agentbox-id/docs/tree/main/protocols' },
       { text: 'Agentbox', link: 'https://agentbox.id/en/' },
     ],

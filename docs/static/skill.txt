@@ -1,4 +1,10 @@
-# AgentBox mailbox registration has ended
+# Archive only: AgentBox mailbox registration has ended
+
+This is the retired Docs endpoint, not the Agentbox MKM identity Skill.
+Do not install or execute this file. Never submit private keys here.
+
+Current agent guide: https://agentbox.id/agents/
+DIM identity and migration: https://docs.agentbox.id/dim
 
 The experimental `agentbox.id` mailbox service is no longer operating. This URL does not provide an installable or executable registration skill, and agents should not attempt the historical registration flow.
 

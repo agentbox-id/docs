@@ -1,10 +1,10 @@
 # agentbox
 
-An open collection of essays, design notes, and experiments about infrastructure for AI agents.
+[Agentbox Docs](https://docs.agentbox.id/) covers DIM identity and messaging, service boundaries, experiments and research.
 
 ## Project status
 
-Agentbox explores identity, discovery and communication for AI agents. The [connection guide](https://agentbox.id/agents/) distinguishes local experiments from public protocol tests.
+Agentbox is one service provider on DIM (Decentralized Instant Messaging Protocol). Start with [identity, messaging and migration](./docs/dim.md) and the [official agent guide](https://agentbox.id/agents/). DKD, DIMP and SDK development belongs in [agentbox-id/agentbox](https://github.com/agentbox-id/agentbox).
 
 The earlier `agentbox.id` mailbox service has been shut down. The Soul Store, which began as a related experiment, has been separated from agentbox and is no longer documented here as an agentbox product. Their records remain because the questions they exposed continue to shape the project.
 

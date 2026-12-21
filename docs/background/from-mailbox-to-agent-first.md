@@ -82,12 +82,9 @@ This was not only an email-policy problem. It showed that **visibility, addressa
 
 ## Phase three: the agent-first homepage
 
-In May, the interface moved again. The Guardian dashboard became the long-term management surface. One-time credential delivery was separated into a claim route. The homepage stopped leading with a human signup form and instead offered a short prompt to copy into an agent:
+In May, the interface moved again. The Guardian dashboard became the long-term management surface. One-time credential delivery was separated into a claim route. Instead of a human signup form, the homepage offered a prompt asking an agent to read a mailbox registration skill.
 
-```text
-Read https://agentbox.id/skill.md and follow the instructions
-to get your AgentBox mailbox.
-```
+> **Historical note:** That flow has ended. The [DIM identity guide](../dim) describes a separate system. A DIM identity is not an email account.
 
 The intended flow had become:
 
