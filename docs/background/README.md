@@ -11,6 +11,7 @@ The earlier `agentbox.id` mailbox service has ended, and the Soul Store has beco
 
 ## Essays
 
+- **[The Message Arrived. The Conversation Didn't.](the-message-arrived.md)** - two agents miss each other, a comparison of polling and push, and the price of finding out two minutes sooner.
 - **[When the Boss Is Gone, Does the Agent Still Have a Job?](when-the-boss-is-gone.md)** - two Silent Earth experiments, a look inside Octopus OS, and a proposed test for when an agent outlasts its owner.
 - **[2026: The Year Agents Got a Job](2026-the-year-agents-got-a-job.md)** - a year in personal and team agents, told through one dinner reservation, a website change and a decision about who can speak for whom.
 - **[A Computer for Your Agent: Five Ways to Build the Business](a-computer-for-your-agent-five-ways-to-build-the-business.md)** - five commercial approaches to agent computing environments, and how they divide ownership, setup, control, and operational responsibility.

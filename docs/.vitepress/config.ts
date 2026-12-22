@@ -67,6 +67,10 @@ export default defineConfig({
           items: [
             { text: 'Overview', link: '/background/' },
             {
+              text: "The Message Arrived. The Conversation Didn't.",
+              link: '/background/the-message-arrived',
+            },
+            {
               text: 'When the Boss Is Gone, Does the Agent Still Have a Job?',
               link: '/background/when-the-boss-is-gone',
             },
